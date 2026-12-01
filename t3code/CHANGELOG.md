@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.13
+
+- Update T3 Code to 0.1.13 ([release notes](https://github.com/pingdotgg/t3code/releases))
+- Update Claude Code to 2.1.333 ([changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
+
 ## 0.1.9.3
 
 - Keep the T3 Code sidebar panel working with T3 Code 0.1.10 and later, which refuses to be shown inside a frame. Only the Home Assistant panel may embed it; port 3773 is unchanged.
