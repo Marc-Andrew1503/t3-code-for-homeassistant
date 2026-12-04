@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.13.4
+
+- Update Claude Code to 2.1.337 ([changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
+
 ## 0.1.13.3
 
 - Update Claude Code to 2.1.336 ([changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
