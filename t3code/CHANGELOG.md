@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.15
+
+- Update T3 Code to 0.1.15 ([release notes](https://github.com/pingdotgg/t3code/releases))
+
 ## 0.1.14
 
 - Update T3 Code to 0.1.14 ([release notes](https://github.com/pingdotgg/t3code/releases))
