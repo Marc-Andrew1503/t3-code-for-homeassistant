@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.15.1
+
+- Update Claude Code to 2.1.341 ([changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
+
 ## 0.1.15
 
 - Update T3 Code to 0.1.15 ([release notes](https://github.com/pingdotgg/t3code/releases))
